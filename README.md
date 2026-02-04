@@ -113,4 +113,4 @@ Visit website render.com and follow the instruction to deploy easily.
 
 ## ✍️ Author
 
-- **Võ Quốc Quang** –
+- **Readify Team** –
